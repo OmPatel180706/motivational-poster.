@@ -1,0 +1,27 @@
+html{
+    background-color: black;
+    color: white;
+}
+
+#id1{
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 7%;
+}
+
+#id1 #id2{
+    border: 5px solid white;
+    width: 100%;
+}
+
+#id1 #id3{
+    text-transform: uppercase;
+    font-size:xx-large;
+    font-family: "Libre Baskerville",serif;
+    text-align: center;
+}
+
+#id1 #id4{
+    font-family: "Libre Baskerville",serif;
+    text-align: center;
+}
